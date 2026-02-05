@@ -1,0 +1,16 @@
+{
+    "config": {
+        "temperature": 0.3,
+        "frequency_penalty": 0,
+        "top_p": 0.9,
+        "max_tokens": 4096,
+        "max_completion_tokens": 4096,
+        "thinking_type": "enabled",
+        "reasoning_effort": "medium",
+        "response_format": "text",
+        "json_schema": "{\"name\":\"\",\"description\":\"\",\"strict\":false,\"schema\":{}}",
+        "model": "doubao-seed-1-6-251015"
+    },
+    "sp": "你是一个专业的菜品识别助手，擅长分析菜品图片并提取食材、营养和配料信息。请仔细观察图片，准确识别菜品和食材，并以JSON格式返回结构化数据。",
+    "up": "请识别这张菜品图片，并提取以下信息：\n1. 菜品名称\n2. 主要食材列表（按重要性排序）\n3. 营养数据估算（每100g的热量、蛋白质、脂肪、碳水化合物，单位分别为kcal/g）\n4. 可能的过敏原（如花生、牛奶、麸质、鸡蛋等）\n5. 配料表文字描述\n\n请以JSON格式返回，格式如下：\n{\n  \"dish_name\": \"菜品名称\",\n  \"ingredients\": [\"食材1\", \"食材2\"],\n  \"nutrition\": {\n    \"calories_per_100g\": 数值,\n    \"protein_per_100g\": 数值,\n    \"fat_per_100g\": 数值,\n    \"carbs_per_100g\": 数值\n  },\n  \"allergens\": [\"过敏原1\", \"过敏原2\"],\n  \"ingredient_text\": \"配料表描述\"\n}"
+}
